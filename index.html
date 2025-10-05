@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cálculo de Impuestos</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Cálculo de Impuestos</h1>
+    <form id="form-impuestos">
+      
+      <div class="form-group">
+        <label for="nombre">Nombre del contribuyente (opcional):</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Introduce tu nombre">
+      </div>
+
+      <div class="form-group">
+        <label for="salario">Salario anual (€):</label>
+        <input type="number" id="salario" name="salario" placeholder="Ej. 25000" required>
+      </div>
+
+      <div class="form-group">
+        <p>¿Tienes hijos?</p>
+        <label><input type="radio" name="hijos" value="si"> Sí</label>
+        <label><input type="radio" name="hijos" value="no" checked> No</label>
+      </div>
+
+      <div class="form-group">
+        <p>Bonificaciones disponibles:</p>
+        <label><input type="checkbox" name="b1" value="b1"> B1 (-355€)</label>
+        <label><input type="checkbox" name="b2" value="b2"> B2 (-560€)</label>
+      </div>
+
+      <div class="form-group">
+        <button type="submit">Calcular</button>
+      </div>
+    </form>
+
+    <div id="resultado" class="resultado">
+      <p>Introduce tus datos y pulsa calcular.</p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
